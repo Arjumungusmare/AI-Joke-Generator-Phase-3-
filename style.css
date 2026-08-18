@@ -1,0 +1,155 @@
+* {
+  margin: 0;
+  padding: 0;
+  text-decoration: none;
+  box-sizing: border-box;
+}
+
+body {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background: linear-gradient(135deg, #f5f7fa, #c3cfe2);
+  font-family: Arial, sans-serif;
+  padding: 20px;
+}
+
+#heading {
+  font-size: 32px;
+  margin-bottom: 10px;
+  text-align: center;
+}
+
+#para {
+  color: #555;
+  text-align: center;
+}
+
+#date {
+  margin-bottom: 30px;
+  color: #777;
+  text-align: center;
+}
+
+#div {
+    margin-top: 20px;
+  width: 100%;
+  max-width: 400px;
+  background: white;
+  padding: 20px 30px;
+  border-radius: 15px;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+#para2 {
+  font-size: 18px;
+  color: #333;
+  line-height: 1.5;
+}
+
+#btn {
+  padding: 12px 25px;
+  border: none;
+  border-radius: 25px;
+  background: #ff7a18;
+  color: white;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+#btn:hover {
+  background: #ff5500;
+  transform: scale(1.05);
+}
+
+#btn:active {
+  transform: scale(0.95);
+}
+
+@media (max-width: 768px) {
+
+  body {
+    padding: 20px;
+  }
+
+  #heading {
+    font-size: 28px;
+  }
+
+  #div {
+    max-width: 380px;
+    padding: 20px 25px;
+  }
+}
+
+@media (max-width: 480px) {
+
+  body {
+    padding: 15px;
+  }
+
+  #heading {
+    font-size: 24px;
+    margin-bottom: 8px;
+  }
+
+  #para {
+    font-size: 15px;
+  }
+
+  #date {
+    font-size: 14px;
+    margin-bottom: 25px;
+  }
+
+  #div {
+    width: 100%;
+    max-width: 350px;
+
+    padding: 18px 20px;
+
+    border-radius: 12px;
+  }
+
+  #para2 {
+    font-size: 16px;
+  }
+
+  #btn {
+    width: 100%;
+    max-width: 250px;
+
+    padding: 12px 20px;
+  }
+}
+
+@media (max-width: 350px) {
+
+  body {
+    padding: 10px;
+  }
+
+  #heading {
+    font-size: 21px;
+  }
+
+  #para {
+    font-size: 14px;
+  }
+
+  #date {
+    font-size: 13px;
+  }
+
+  #div {
+    padding: 15px;
+  }
+
+  #para2 {
+    font-size: 15px;
+  }
+}
